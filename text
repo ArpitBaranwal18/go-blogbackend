@@ -1,0 +1,2 @@
+For restart the xampp-(apache) run this command-
+sudo /opt/lampp/lampp start
